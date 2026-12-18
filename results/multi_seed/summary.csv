@@ -1,0 +1,8 @@
+model,gamma,k_dom_mean,k_dom_std,pde_mean,pde_std,time_mean
+PINN_220,mid_k,6.2832,0.0000,nan,nan,nan
+PINN_900,mid_k,6.2832,0.0000,nan,nan,nan
+HCPINN_220,mid_k,6.2832,0.0000,nan,nan,nan
+HCPINN_900,mid_k,6.2832,0.0000,nan,nan,nan
+FFPINN_s5,mid_k,6.2832,0.0000,nan,nan,nan
+FFPINN_s12.5,mid_k,10.0531,3.0781,nan,nan,nan
+FFPINN_s25,mid_k,18.8496,8.8858,nan,nan,nan
